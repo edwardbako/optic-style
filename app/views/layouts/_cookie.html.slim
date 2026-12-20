@@ -1,0 +1,10 @@
+#cookie-banner.cookie-banner style="display: none;"
+  .container
+    .row
+      .col-xs-12.col-md-8
+        p.cookie-banner__text
+          ' Этот сайт использует cookie для работы и аналитики. Продолжая пользоваться сайтом, вы принимаете условия
+          = link_to "соглашения об использовании cookie", cookie_agreement_path
+      .col-xs-12.col-md-4.text-right
+        button.btn.btn-primary.js-cookie-accept type="button" Принять
+        button.btn.btn-default.js-cookie-decline type="button" Только необходимые

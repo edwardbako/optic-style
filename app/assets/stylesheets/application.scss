@@ -41,6 +41,7 @@
 @import 'upload';
 @import 'image';
 @import 'products';
+@import 'cookie';
 
 @import 'carousel';
 
@@ -49,7 +50,9 @@ body {
   width: 100%;
 }
 
-.row, td, dd {
+.row,
+td,
+dd {
   position: relative !important;
 }
 
@@ -70,7 +73,12 @@ body {
   z-index: 10000;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: $rgba-secondary-2-3;
   font-weight: bold;
 }

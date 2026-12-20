@@ -16,6 +16,14 @@ EOS
 
   end
 
+  def cookie_agreement
+    @titles_list += ['Соглашение cookie']
+  end
+
+  def policy
+    @titles_list += ['Политика обработки персональных данных']
+  end
+
   def service
     @titles_list += ['Услуги']
   end

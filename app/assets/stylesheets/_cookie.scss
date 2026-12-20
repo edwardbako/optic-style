@@ -1,0 +1,84 @@
+.cookie-banner {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  max-width: 1140px;
+  margin: 0 auto;
+  z-index: 9999;
+  background-color: #22252a;
+  color: #f1f3f5;
+  border-radius: 8px;
+  padding: 16px 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Убираем лишние внутренние отступы у bootstrap-контейнера внутри карточки */
+.cookie-banner .container {
+  width: 100%;
+  padding: 0;
+}
+
+.cookie-banner__text {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #d1d5db;
+}
+
+.cookie-banner__text strong {
+  color: #ffffff;
+}
+
+.cookie-banner__text a {
+  color: #60a5fa;
+  text-decoration: underline;
+}
+
+.cookie-banner__text a:hover {
+  color: #93c5fd;
+}
+
+.cookie-banner .text-right {
+  text-align: left;
+}
+
+.cookie-banner .btn {
+  margin-right: 8px;
+  font-size: 13px;
+  padding: 6px 14px;
+  border-radius: 4px;
+}
+
+/* Контрастная вторичная кнопка для тёмного фона */
+.cookie-banner .btn-default {
+  background-color: transparent;
+  color: #e5e7eb;
+  border-color: #4b5563;
+}
+
+.cookie-banner .btn-default:hover {
+  background-color: #374151;
+  color: #ffffff;
+  border-color: #6b7280;
+}
+
+@media (min-width: 992px) {
+  .cookie-banner .row {
+    display: flex;
+    align-items: center;
+  }
+
+  .cookie-banner__text {
+    margin-bottom: 0;
+  }
+
+  .cookie-banner .text-right {
+    text-align: right;
+  }
+
+  .cookie-banner .btn {
+    margin-right: 0;
+    margin-left: 8px;
+  }
+}

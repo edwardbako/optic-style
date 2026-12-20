@@ -19,6 +19,8 @@
 
 #= require app
 #= require carousel
+#= require metrika
+
 #= require yt
 
 #= require cable

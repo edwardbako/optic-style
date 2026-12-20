@@ -60,6 +60,8 @@ Rails.application.routes.draw do
   get 'reviews' => 'welcome#reviews'
 
   get 'acuvue' => "welcome#acuvue"
+  get 'cookie_agreement' => "welcome#cookie_agreement"
+  get 'policy' => "welcome#policy"
 
   %w( 404 422 500 503).each do |code|
     get code, to: 'exceptions#show', code: code
